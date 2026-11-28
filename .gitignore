@@ -1,0 +1,8 @@
+/userdata/
+/runtime/
+/build/
+/source/build/
+/grail-match-*.json
+/grail-match-*.txt
+__pycache__/
+Thumbs.db

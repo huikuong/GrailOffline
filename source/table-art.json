@@ -1,0 +1,721 @@
+{
+  "roles": [
+    {
+      "role": 26,
+      "title": "魔弓",
+      "file": "role-026.jpg",
+      "workshop": "2178078304",
+      "card": 72600,
+      "guid": "36a9aa",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2072261253120787051/3E8557D906C10BC3D06E006D4CC8BB62BDE489D1/"
+    },
+    {
+      "role": 28,
+      "title": "红莲骑士",
+      "file": "role-028.jpg",
+      "workshop": "2178078304",
+      "card": 72500,
+      "guid": "7c3afc",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2072261253120787160/BAC260334BE9E3489006FE7D72ECDD787EC31C95/"
+    },
+    {
+      "role": 29,
+      "title": "魔枪",
+      "file": "role-029.jpg",
+      "workshop": "2178078304",
+      "card": 72300,
+      "guid": "a3e369",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2072261253120787392/E00ACA31FC0A6BCBEEF952B07DFB79031389B7F5/"
+    },
+    {
+      "role": 32,
+      "title": "精灵射手",
+      "file": "role-032.jpg",
+      "workshop": "2178078304",
+      "card": 941000,
+      "guid": "19d881",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/45695870934635574/D2B6AB2C9438DCAD75A58F4982D6376AA1148104/"
+    },
+    {
+      "role": 33,
+      "title": "阴阳师",
+      "file": "role-033.jpg",
+      "workshop": "2178078304",
+      "card": 941300,
+      "guid": "d88671",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/45695870934635466/6FE34A941E97E96563D8F15E648FCBA54E6056DC/"
+    },
+    {
+      "role": 34,
+      "title": "血色剑灵",
+      "file": "role-034.jpg",
+      "workshop": "2178078304",
+      "card": 71800,
+      "guid": "f42555",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2072261253120787828/2ACD109F88FCDC157BC0558E5D7390056C431FC7/"
+    },
+    {
+      "role": 35,
+      "title": "月之女神",
+      "file": "role-035.jpg",
+      "workshop": "2178078304",
+      "card": 940900,
+      "guid": "f07192",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/45695870934635611/A09CCE43A7190FCC3ECD2A4FA09C9C5796BA882F/"
+    },
+    {
+      "role": 36,
+      "title": "兽灵武士",
+      "file": "role-036.jpg",
+      "workshop": "2178078304",
+      "card": 71600,
+      "guid": "b0a9ff",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2072261253120788234/860F62F6C87D21E6A57F674B1DC61978053437BF/"
+    },
+    {
+      "role": 37,
+      "title": "圣弓",
+      "file": "role-037.jpg",
+      "workshop": "2178078304",
+      "card": 940800,
+      "guid": "152372",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/45695870934635657/FCB3B62C9B07A6BEDA67B5997803F8157AA52472/"
+    },
+    {
+      "role": 108,
+      "title": "魔法少女（SP）",
+      "file": "role-108.jpg",
+      "workshop": "2178078304",
+      "card": 991000,
+      "guid": "19009b",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/13183397735837607335/68CBE257419DD4B4750497F71CF5FEE4D9EC64BA/",
+      "printing": "10th-TC008S2，卡面列有法力护盾。"
+    },
+    {
+      "role": 201,
+      "title": "红衣主教",
+      "file": "role-201.jpg",
+      "workshop": "2178078304",
+      "card": 500201,
+      "object": "Champion_ID_038A1",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/45704927284234305/0382B89B0B7FEB87DBC9BF58D407FB3B60607596/",
+      "sheet": "Extend_ID_038B1",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45704927284308645/1FFF75BCAA09FC9FB6BA674B39AAC476E2C72285/",
+      "exclusive": [
+        "Exclusive_ID_038C2"
+      ]
+    },
+    {
+      "role": 202,
+      "title": "铸律者",
+      "file": "role-202.jpg",
+      "workshop": "2178078304",
+      "card": 500202,
+      "object": "Champion_ID_038A2",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/45704927284234420/420CDD6405E3410420ECC7AF699EB5D7205243EB/",
+      "sheet": "Extend_ID_038B2",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45704927284308177/F3F204A694DB42399E7B5148B4AE1C38A3C995FE/",
+      "exclusive": [
+        "Exclusive_ID_038C2"
+      ]
+    },
+    {
+      "role": 203,
+      "title": "记录者",
+      "file": "role-203.jpg",
+      "workshop": "2178078304",
+      "card": 500203,
+      "object": "Champion_ID_039A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/45704927284234548/3B9948657BA2D57E96EB90F3128E27309C9F4EC3/",
+      "sheet": "Extend_ID_039B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45704927284308027/4F0F44ED862DB61F6186085A17E1D831B8FB22BE/",
+      "exclusive": [
+        "Exclusive_ID_039C1"
+      ]
+    },
+    {
+      "role": 204,
+      "title": "游击士",
+      "file": "role-204.jpg",
+      "workshop": "2178078304",
+      "card": 500204,
+      "object": "Champion_ID_040A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/1924751250076696421/54969E31D6305833E6D32AC25ED7B91DDA4E98C7/",
+      "sheet": "Extend_ID_040B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670342977692/2D1BF9D42971A0E1EA3A139A15572C9883125073/",
+      "exclusive": []
+    },
+    {
+      "role": 205,
+      "title": "圣庭检察士",
+      "file": "role-205.jpg",
+      "workshop": "2178078304",
+      "card": 500205,
+      "object": "Champion_ID_041A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2072261253120788484/7104F144C810BDDB674AE78DA555D89AE2DDFBE2/",
+      "sheet": "Extend_ID_041B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670342989797/E325D98B1078A753FA4B45505A1796EF01DFB25F/",
+      "exclusive": [
+        "Exclusive_ID_041C"
+      ]
+    },
+    {
+      "role": 206,
+      "title": "星坠女巫",
+      "file": "role-206.jpg",
+      "workshop": "2178078304",
+      "card": 500206,
+      "object": "Champion_ID_042A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2072261253120788625/AA1A6C45D792B9CE7F37BDD1752749C30B42799C/",
+      "sheet": "Extend_ID_042B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670342977769/D9B54D37253B043FC397C89099200C77BD8F4607/",
+      "exclusive": [
+        "Exclusive_ID_042C1",
+        "Exclusive_ID_042C2",
+        "Exclusive_ID_042C3"
+      ]
+    },
+    {
+      "role": 207,
+      "title": "战斗法师",
+      "file": "role-207.jpg",
+      "workshop": "2178078304",
+      "card": 500207,
+      "object": "Champion_ID_043A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2072261253120788741/4C94CFD8FC69EC2B50CE8EFB084C15F4B670F190/",
+      "sheet": "Extend_ID_043B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45704927284308303/818386E5ED7209BC5638CDD551ABD7916070A88D/",
+      "exclusive": []
+    },
+    {
+      "role": 208,
+      "title": "猎巫人",
+      "file": "role-208.jpg",
+      "workshop": "2178078304",
+      "card": 500208,
+      "object": "Champion_ID_044A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2072261253120788854/A62C901E20E5BAED8BC8503C0EFCC891A4797F3B/",
+      "sheet": "Extend_ID_044B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670342977885/B4C62DC887FD907207099BCB177E3408CD490954/",
+      "exclusive": []
+    },
+    {
+      "role": 209,
+      "title": "圣殿骑士",
+      "file": "role-209.jpg",
+      "workshop": "2178078304",
+      "card": 500209,
+      "object": "Champion_ID_045A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2072261253120788979/133565B9090D6FDB85AC97593B9313F5C0E2A11D/",
+      "sheet": "Extend_ID_045B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/11895841355437295863/5DDABF6849F559E127FCEC9F33EFF5FAFAACBFD3/",
+      "exclusive": []
+    },
+    {
+      "role": 210,
+      "title": "矜贵之女",
+      "file": "role-210.jpg",
+      "workshop": "2178078304",
+      "card": 500210,
+      "object": "Champion_ID_046A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2313228185249974644/F8D03C4C8DA9F73E5C775D191981B8054FF5B95D/",
+      "sheet": "Extend_ID_046B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670342990125/884D224B6B0FE4149D9AFDDA1EC5358B2B1512D9/",
+      "exclusive": []
+    },
+    {
+      "role": 211,
+      "title": "原初之弓",
+      "file": "role-211.jpg",
+      "workshop": "2178078304",
+      "card": 500211,
+      "object": "Champion_ID_047A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2072261253120789140/5D44818C3CFF86E09068D7545943EFB4EBAFCDEF/",
+      "sheet": "Extend_ID_047B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670342990235/2EF8FEDC826D7BBF2EA411F9217F7E6969BBB4BD/",
+      "exclusive": [
+        "Exclusive_ID_047C1"
+      ]
+    },
+    {
+      "role": 212,
+      "title": "噬神者",
+      "file": "role-212.jpg",
+      "workshop": "2178078304",
+      "card": 500212,
+      "object": "Champion_ID_048A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2313228185249975439/1FF8C7FA2CA400F651CB96D5B3463BF87D1D8576/",
+      "sheet": "Extend_ID_048B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45704927284308426/80B3995710235E0AE5376EF920BFE94E19B05B4B/",
+      "exclusive": [
+        "Exclusive_ID_048C1",
+        "Exclusive_ID_048C2"
+      ]
+    },
+    {
+      "role": 213,
+      "title": "神秘学者",
+      "file": "role-213.jpg",
+      "workshop": "2178078304",
+      "card": 500213,
+      "object": "Champion_ID_049A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2313228185249975134/CB14992C1746F22F5F2EFAD16322AB16FA1162B1/",
+      "sheet": "Extend_ID_049B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45704927284308574/F0688DC1F1C39318FD799713703D2BB34AB5B145/",
+      "exclusive": []
+    },
+    {
+      "role": 214,
+      "title": "女仆长",
+      "file": "role-214.jpg",
+      "workshop": "2178078304",
+      "card": 500214,
+      "object": "Champion_ID_050A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2313228185249974067/9FDAE707369116521F0B5E0ECA4A01EDD2F9E02A/",
+      "sheet": "Extend_ID_050B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670342990385/83DB4D13FDBE3DA24EDAEAB46357FCA0D166AF1A/",
+      "exclusive": [
+        "Exclusive_ID_050C"
+      ]
+    },
+    {
+      "role": 215,
+      "title": "剑之魔女",
+      "file": "role-215.jpg",
+      "workshop": "2178078304",
+      "card": 500215,
+      "object": "Champion_ID_051A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2072261253120789257/9CA07C3552F13EC1F9AD588BCEEE4FBB150EE433/",
+      "sheet": "Extend_ID_051B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670342978268/7E7D447B2AAD156C0DD71DE607B616538DE0DD87/",
+      "exclusive": []
+    },
+    {
+      "role": 216,
+      "title": "结界师",
+      "file": "role-216.jpg",
+      "workshop": "2178078304",
+      "card": 500216,
+      "object": "Champion_ID_052A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2313228185249975293/27FE5CB68C4CFA6CBCFFB961CFDA1832062D9204/",
+      "sheet": "Extend_ID_052B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670342990430/14C8206F17C89773BD71D3667570BBEC8E3B30D6/",
+      "exclusive": [
+        "Exclusive_ID_052C"
+      ]
+    },
+    {
+      "role": 217,
+      "title": "染污者",
+      "file": "role-217.jpg",
+      "workshop": "2178078304",
+      "card": 500217,
+      "object": "Champion_ID_053A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2313228185249974474/0315AA2B7C2C03BC3E3354A3F6B2D129541D577A/",
+      "sheet": "Extend_ID_053B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670342990544/5C8D48BA744B86339255297E73145E31F689B262/",
+      "exclusive": []
+    },
+    {
+      "role": 218,
+      "title": "传教士",
+      "file": "role-218.jpg",
+      "workshop": "2178078304",
+      "card": 500218,
+      "object": "Champion_ID_055A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/45704927284234953/99DDD893DBC860EC774EB2B47A774D7496067D94/",
+      "sheet": "Extend_ID_055B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45704927284308252/A87784B8E47028CA793D69B3CD29126A003BB8F9/",
+      "exclusive": [
+        "Exclusive_ID_055C"
+      ]
+    },
+    {
+      "role": 219,
+      "title": "大罪司教",
+      "file": "role-219.jpg",
+      "workshop": "2178078304",
+      "card": 500219,
+      "object": "Champion_ID_055E",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/10992777148342521694/1736BD4C08AB71D64FDAFD406B8D2443DBB74395/",
+      "sheet": "Extend_ID_055F",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/12711096251884443655/9B4C36228F64154DB2586F7A85EBEA1B0D1E1372/",
+      "exclusive": [
+        "Exclusive_ID_055G"
+      ]
+    },
+    {
+      "role": 220,
+      "title": "仲裁者（物语）",
+      "file": "role-220.jpg",
+      "workshop": "2178078304",
+      "card": 500220,
+      "object": "Champion_ID_056A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/15186593155775965766/D78493DEACAFE82C4244537581451385E17F3998/",
+      "sheet": "Extend_ID_056B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/17645087258537754176/A15ED759B0323D7BFB16DCAC184854020C37E762/",
+      "exclusive": [
+        "Exclusive_ID_056C1",
+        "Exclusive_ID_056C2"
+      ]
+    },
+    {
+      "role": 221,
+      "title": "异教徒",
+      "file": "role-221.jpg",
+      "workshop": "2178078304",
+      "card": 500221,
+      "object": "Champion_ID_066A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/45704927284235062/6742415B7EC5276AFB8EF55A2268222B46525829/",
+      "sheet": "Extend_ID_066B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/13969420073847434329/EA69B2ECDC30A17642CB29B951420B9E7F1AEFFA/",
+      "exclusive": [
+        "Exclusive_ID_066C2",
+        "Exclusive_ID_066C3"
+      ]
+    },
+    {
+      "role": 222,
+      "title": "古神祭祀",
+      "file": "role-222.jpg",
+      "workshop": "2178078304",
+      "card": 500222,
+      "object": "Champion_ID_066E",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/13270366156170186961/0D93DC90398E51B965A85D57D879874D790AAE26/",
+      "sheet": "Extend_ID_066F",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/9344810959005219911/383D16AF125F2974BA163E228DC4A780CE80457C/",
+      "exclusive": [
+        "Exclusive_ID_066G2",
+        "Exclusive_ID_066G3"
+      ]
+    },
+    {
+      "role": 223,
+      "title": "萝莉番长",
+      "file": "role-223.jpg",
+      "workshop": "2178078304",
+      "card": 500223,
+      "object": "Champion_ID_068A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/45704927284235175/2CCD26A7F2B8D3D128A8CAB309A431B490A34B19/",
+      "sheet": "Extend_ID_068B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45704927284308124/D46CBC9C6AB209E24A9671394E861852280C270D/",
+      "exclusive": []
+    },
+    {
+      "role": 224,
+      "title": "见习制片",
+      "file": "role-224.jpg",
+      "workshop": "2178078304",
+      "card": 500224,
+      "object": "Champion_ID_069A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/45704927284235270/AB599FFFC9FB15073BF95A986DF9592795E18A09/",
+      "sheet": "Extend_ID_069F",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45704927284308719/569D722D01B6EC46F6B416BC2E023ABADBAA74BE/",
+      "exclusive": []
+    },
+    {
+      "role": 225,
+      "title": "乐团首席",
+      "file": "role-225.jpg",
+      "workshop": "2178078304",
+      "card": 500225,
+      "object": "Champion_ID_070A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/10505301991834987213/651316EB5638144350769597FB20668B2BEE6E5A/",
+      "sheet": "Extend_ID_070B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/14120865703678676900/E042CA23C450435061CA5FA41F4E7298D0642D2C/",
+      "exclusive": []
+    },
+    {
+      "role": 226,
+      "title": "捣蛋萝莉",
+      "file": "role-226.jpg",
+      "workshop": "2178078304",
+      "card": 500226,
+      "object": "Champion_ID_881A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2477616931288771188/FB0B181EB3C988295CE53A2B65CEC9937770BC90/",
+      "sheet": "Extend_ID_881B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670347302554/6AD305D951B053D53EAFD5DAC827B20E706F5698/",
+      "exclusive": []
+    },
+    {
+      "role": 227,
+      "title": "灵熙之潮",
+      "file": "role-227.jpg",
+      "workshop": "2178078304",
+      "card": 500227,
+      "object": "Champion_ID_E01A",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2072261253120789537/F5F9242E8CA81FA184164F51B1B5F0EC1EF36DD4/",
+      "sheet": "Extend_ID_E01B",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670342978361/A7171656734FEDA2549921F85C08BBD1006645B2/",
+      "exclusive": []
+    },
+    {
+      "role": 228,
+      "title": "剑之子",
+      "file": "role-228.jpg",
+      "workshop": "2178078304",
+      "card": 500228,
+      "object": "Champion_ID_001E",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/12334004040930182738/F119BB016C1F42D5249EA82654399A70964BB6E3/",
+      "sheet": "Extend_ID_001F",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/12297405374399720645/9DE78983AC896970EA3365D34FAECFD8BC07DBC6/",
+      "exclusive": []
+    },
+    {
+      "role": 229,
+      "title": "暴食少女",
+      "file": "role-229.jpg",
+      "workshop": "2178078304",
+      "card": 500229,
+      "object": "Champion_ID_008E",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2072261253120784983/C4C6BE2345DA4B1CDD52A3D78BE62FFEECD12717/",
+      "sheet": "Extend_ID_008F",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670342975849/E3E33B775313EAB3020E8530F15BCDED768E8F59/",
+      "exclusive": []
+    },
+    {
+      "role": 230,
+      "title": "贪婪少女",
+      "file": "role-230.jpg",
+      "workshop": "2178078304",
+      "card": 500230,
+      "object": "Champion_ID_008E3",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2477616931288770990/F6983D58FF4AF37FA646715A25AD5025C7E75051/",
+      "sheet": "Extend_ID_008F3",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670347302415/828F32B856DC05C4D1386C6E7E0A96AFF39FCBD5/",
+      "exclusive": []
+    },
+    {
+      "role": 231,
+      "title": "怠惰少女",
+      "file": "role-231.jpg",
+      "workshop": "2178078304",
+      "card": 500231,
+      "object": "Champion_ID_008E4",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/17295777990048619130/BE8DA216EC6212D0CE9605A869E239300CD1E37D/",
+      "sheet": "Extend_ID_008F4",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/16214384912592462602/7007F622F58D6E2BAE1356166A66DA5435389E6A/",
+      "exclusive": []
+    },
+    {
+      "role": 232,
+      "title": "嫉妒少女",
+      "file": "role-232.jpg",
+      "workshop": "2178078304",
+      "card": 500232,
+      "object": "Champion_ID_008E5",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/18308744240959165350/0FBA05A75E49E392E64D05E89B22B45615C630D9/",
+      "sheet": "Extend_ID_008F5",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/14406660742007156199/E4196E98023FC81D073C368980CCD1FBC021FB9C/",
+      "exclusive": []
+    },
+    {
+      "role": 233,
+      "title": "咒符师",
+      "file": "role-233.jpg",
+      "workshop": "2178078304",
+      "card": 500233,
+      "object": "Champion_ID_018E",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/2313228185249974275/EB6D5D34F88655E1F2EC11DE3DF417AB912282DF/",
+      "sheet": "Extend_ID_018F",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/45696670342989162/3F6901C146A991A6BBE998FAE7592526902AAE66/",
+      "exclusive": []
+    },
+    {
+      "role": 234,
+      "title": "魔弓EX",
+      "file": "role-234.jpg",
+      "workshop": "2178078304",
+      "card": 500234,
+      "object": "Champion_ID_026E",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/12991827030309110656/79E93DDBD96C423CC626657D0E8CEDF4AB390F9B/",
+      "sheet": "Extend_ID_026F",
+      "sheetSource": "https://steamusercontent-a.akamaihd.net/ugc/11291195359517950573/2C35D2C76DC6429E6B6C061127C144A53AAA1F73/",
+      "exclusive": []
+    }
+  ],
+  "componentReference": {
+    "title": "特搏休闲空间《星杯传说》实物配件图",
+    "url": "https://tablespace.pixnet.net/blog/posts/12177168448",
+    "sections": "星石卡、星杯卡、治愈卡、指示物卡。比对红色宝石、蓝色水晶、金杯、蓝白十字与黄蓝双色魂的图案。"
+  },
+  "components": [
+    {
+      "key": "cup",
+      "title": "圣杯",
+      "file": "cup.jpg",
+      "source": "http://cloud-3.steamusercontent.com/ugc/1465309792759744212/1F0DF037004B81F09566BD1C7FA47614377BBBCC/",
+      "workshop": "2166943225"
+    },
+    {
+      "key": "gem",
+      "title": "宝石",
+      "file": "gem.png",
+      "source": "http://cloud-3.steamusercontent.com/ugc/1465309792759355184/1C54328B36C480C9C540BDEA62AFD243CDFAC8C8/",
+      "workshop": "2166943225"
+    },
+    {
+      "key": "crystal",
+      "title": "水晶",
+      "file": "crystal.png",
+      "source": "http://cloud-3.steamusercontent.com/ugc/1465309792759355575/565EBD254B2555FF0670DE735D7669338DC106C8/",
+      "workshop": "2166943225"
+    },
+    {
+      "key": "heal",
+      "title": "治疗",
+      "file": "heal.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/1924751250074722124/C994DB57968CE972E826CFDB301B697A0BF0D755/",
+      "workshop": "2178078304"
+    },
+    {
+      "key": "soul-yellow",
+      "title": "黄魂",
+      "file": "soul-yellow.jpg",
+      "source": "http://cloud-3.steamusercontent.com/ugc/1465309792759764329/01BD01E2F6C382C6871EE7265F8E277EC65F3264/",
+      "workshop": "2166943225"
+    },
+    {
+      "key": "soul-blue",
+      "title": "蓝魂",
+      "file": "soul-blue.jpg",
+      "source": "http://cloud-3.steamusercontent.com/ugc/1465309792759761407/9D4DD231214C4CA03252A17EEC89355F86EB6A9E/",
+      "workshop": "2166943225"
+    }
+  ],
+  "anniversarySpecials": [
+    {
+      "object": "Exclusive_ID_038C2",
+      "card": 510000,
+      "title": "王权宝珠",
+      "file": "Exclusive_ID_038C2.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/13886821406277454070/F7B2E81576CB8C846C41F0C97BBC9B53CFFCA33E/"
+    },
+    {
+      "object": "Exclusive_ID_039C1",
+      "card": 510001,
+      "title": "史书",
+      "file": "Exclusive_ID_039C1.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/15593883114502503043/52E64BCDA9E9369BD6C507F954D1B114017085A9/"
+    },
+    {
+      "object": "Exclusive_ID_041C",
+      "card": 510002,
+      "title": "庇护领域",
+      "file": "Exclusive_ID_041C.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/10194235036079533730/EAB88DA6A8341BF5EBCF33E91E9EBE8E72F6047A/"
+    },
+    {
+      "object": "Exclusive_ID_042C1",
+      "card": 510003,
+      "title": "律法:繁星",
+      "file": "Exclusive_ID_042C1.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/14185402687601375642/825CAA707AC7C1C2A9A4BDE6CC26BF4CECEDFB37/"
+    },
+    {
+      "object": "Exclusive_ID_042C2",
+      "card": 510004,
+      "title": "律法:影月",
+      "file": "Exclusive_ID_042C2.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/18372159065642534915/2A27CC2278F8F340E6B2B6F74BF0F6B379304DDD/"
+    },
+    {
+      "object": "Exclusive_ID_042C3",
+      "card": 510005,
+      "title": "律法:蚀日",
+      "file": "Exclusive_ID_042C3.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/14763679221708451799/AE2B09D50373476F3EA99B381AAAD2C879A6C101/"
+    },
+    {
+      "object": "Exclusive_ID_047C1",
+      "card": 510006,
+      "title": "圣煌辉光炮",
+      "file": "Exclusive_ID_047C1.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/15514009575868497190/9B08FAD5562082D82EC57D66EE7C80ABD3C28ADB/"
+    },
+    {
+      "object": "Exclusive_ID_048C1",
+      "card": 510007,
+      "title": "异刃",
+      "file": "Exclusive_ID_048C1.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/15054323107458251681/3152FF886BADBB50AD375E9CCB1B7CD132BEC3E8/"
+    },
+    {
+      "object": "Exclusive_ID_048C2",
+      "card": 510008,
+      "title": "魔刃",
+      "file": "Exclusive_ID_048C2.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/15107873119014550964/411D846A8CAD9081D262DEA9C8DCCF25EF1FC1EB/"
+    },
+    {
+      "object": "Exclusive_ID_050C",
+      "card": 510009,
+      "title": "风穴",
+      "file": "Exclusive_ID_050C.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/18159397011774882700/2935D31A83BBA2CFD62D12069A2ECF7078D225C2/"
+    },
+    {
+      "object": "Exclusive_ID_052C",
+      "card": 510010,
+      "title": "绝界",
+      "file": "Exclusive_ID_052C.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/17516356551608197103/8DFB3910F5C6C0F4069F71BAA69B0B963CDD1C97/"
+    },
+    {
+      "object": "Exclusive_ID_055C",
+      "card": 510011,
+      "title": "路标",
+      "file": "Exclusive_ID_055C.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/16542010666934936999/0F7A547C3EDBB4D31016B8E8FECB1FFDF2C4FA97/"
+    },
+    {
+      "object": "Exclusive_ID_055G",
+      "card": 510012,
+      "title": "路标",
+      "file": "Exclusive_ID_055G.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/12735530438795463971/C2B35A552754F26B74619FD631D3698DEFE2D296/"
+    },
+    {
+      "object": "Exclusive_ID_056C1",
+      "card": 510013,
+      "title": "天平(左)",
+      "file": "Exclusive_ID_056C1.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/13669072408186694246/518FAB1C6ADCCB4F869F313D02EA41D6A43C9384/"
+    },
+    {
+      "object": "Exclusive_ID_056C2",
+      "card": 510014,
+      "title": "天平(右)",
+      "file": "Exclusive_ID_056C2.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/13128552981228469949/A9ECF8D8E794D4321197DDE7377EC5C8B5AD2C2E/"
+    },
+    {
+      "object": "Exclusive_ID_066C2",
+      "card": 510015,
+      "title": "末日预言",
+      "file": "Exclusive_ID_066C2.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/18382451553807188679/D1BA0B883AEC238CF7A6FE686C7BFB143D0F0EE0/"
+    },
+    {
+      "object": "Exclusive_ID_066C3",
+      "card": 510016,
+      "title": "末日预言",
+      "file": "Exclusive_ID_066C3.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/13516778145475551462/5E83EF550029C2B11D295958B393BF0DFF79DE52/"
+    },
+    {
+      "object": "Exclusive_ID_066G2",
+      "card": 510017,
+      "title": "极乐梦镜",
+      "file": "Exclusive_ID_066G2.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/18269215539198187573/4FD9E654916834AAF4E8A228124E023DE203D476/"
+    },
+    {
+      "object": "Exclusive_ID_066G3",
+      "card": 510018,
+      "title": "极乐梦镜",
+      "file": "Exclusive_ID_066G3.jpg",
+      "source": "https://steamusercontent-a.akamaihd.net/ugc/11319394520864880360/A312B3DA284E0B1A5BF915F345F9D81B77DC982C/"
+    }
+  ]
+}

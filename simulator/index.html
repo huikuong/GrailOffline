@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>星杯传说 · 单机对战</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48 64x64 128x128 256x256">
+  <link rel="apple-touch-icon" href="/art/grail-mark.png">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="preload" href="/art/lobby-citadel.webp" as="image" fetchpriority="high">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <button id="home" type="button" class="brand" aria-label="返回对战">
+      <img class="brand-mark" src="/art/grail-mark.png" alt="" width="36" height="36">
+      <span>星杯<span class="brand-divider"></span><small>单机对战</small></span>
+    </button>
+    <nav aria-label="主导航">
+      <button id="battle-tab" class="nav-item selected" type="button">对战</button>
+      <button id="gallery-tab" class="nav-item" type="button">图鉴</button>
+    </nav>
+    <span class="local-status"><span></span>本机模式</span>
+  </header>
+  <main id="app" aria-live="polite">
+    <p class="loading">正在读取本机卡牌资料…</p>
+  </main>
+  <div id="battle-effects" aria-hidden="true"></div>
+  <dialog id="pool-dialog" aria-labelledby="pool-title">
+    <form id="pool-form">
+      <header><p id="pool-mode"></p><h2 id="pool-title">选择英雄卡池</h2>
+        <p>你和所有 AI 都从本局卡池选将。</p></header>
+      <div id="pool-presets" role="radiogroup" aria-label="卡池范围"></div>
+      <div id="pool-list" hidden></div>
+      <footer><span id="pool-count" aria-live="polite"></span>
+        <button class="button secondary" type="button" id="pool-cancel">返回</button>
+        <button class="button" type="submit" id="pool-confirm">进入选将</button></footer>
+    </form>
+  </dialog>
+  <section id="seat-help" popover="auto" role="dialog" aria-labelledby="seat-help-title">
+    <header><h2 id="seat-help-title"></h2><button type="button" id="close-seat-help" aria-label="关闭技能说明">×</button></header>
+    <div id="seat-help-rules"></div>
+  </section>
+  <dialog id="card-dialog" class="card-dialog">
+    <div id="card-detail"></div>
+    <form method="dialog"><button class="button secondary" value="close">关闭</button></form>
+  </dialog>
+  <dialog id="print-dialog" aria-labelledby="print-title">
+    <header><h2 id="print-title"></h2><div class="print-actions">
+      <button type="button" id="print-zoom" class="button secondary" aria-pressed="false">放大</button>
+      <form method="dialog"><button type="submit" class="button secondary">关闭</button></form>
+    </div></header>
+    <div class="print-canvas" tabindex="0" aria-label="卡面原图，可滚动查看"><img id="print-image" alt=""></div>
+  </dialog>
+  <dialog id="leave-dialog">
+    <h2>结束当前对战？</h2>
+    <p>返回大厅会清除本局进度。</p>
+    <form method="dialog" class="dialog-actions">
+      <button class="button secondary" value="cancel">继续对战</button>
+      <button class="button" value="leave">结束本局</button>
+    </form>
+  </dialog>
+</body>
+</html>
